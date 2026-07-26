@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- USERNAME SCREEN -->
+    <div id="username-screen" class="card">
+        <h2>Quiz Application</h2>
+        <input type="text" id="username" placeholder="Enter your name">
+        <button id="enter-btn">Enter</button>
+    </div>
+
+    <!-- LEVEL SCREEN -->
+    <div id="level-screen" class="card hide">
+        <h2>Select Level</h2>
+
+        <select id="level">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button id="start-level-btn">Start Quiz</button>
+        <button id="back-to-user-btn">Back</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-container" class="card hide">
+        <h3 id="question"></h3>
+        <div id="options"></div>
+        <button id="next-btn" class="hide">Next</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="card hide">
+        <h2>Result</h2>
+        <p id="final-score"></p>
+        <button id="back-btn">Back to Levels</button>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
